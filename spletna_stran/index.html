@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions – Storitve | TechSolutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="glava">
+            <a class="logo" href="index.html"><span class="logo-ikona"><img src="logo.png" alt=""></span><span>TechSolutions</span></a>
+            <nav aria-label="Glavna navigacija">
+                <a href="index.html">Domov</a>
+                <a href="index.html#storitve" class="aktivna" aria-current="page">Storitve</a>
+                <a href="index.html#o-nas">O nas</a>
+                <a href="index.html#kontakt">Kontakt</a>
+                <a class="gumb racun-gumb" href="prijava.html">Moj račun</a>
+            </nav>
+        </div>
+    </header>
+    <main class="storitve-stran">
+        <h1 id="storitve">Naše storitve</h1>
+        <p class="sredina">Izberite storitev, ki jo potrebujete, in oddajte naročilo.</p>
+
+        <div class="iskanje">
+            <label class="skrito" for="iskanje">Iskanje storitev</label>
+            <input id="iskanje" type="search" placeholder="Išči storitve ..." title="Za iskanje po strani uporabite Ctrl + F.">
+        </div>
+
+        <section class="storitev">
+            <div class="znak" aria-hidden="true"></div>
+            <div>
+                <h2>Razvoj spletnih strani</h2>
+                <p>Izdelava sodobnih in odzivnih spletnih strani za podjetja in posameznike.</p>
+            </div>
+            <a class="gumb" href="narocilo.html">Naroči</a>
+        </section>
+        <section class="storitev">
+            <div class="znak" aria-hidden="true"></div>
+            <div>
+                <h2>Izdelava aplikacij</h2>
+                <p>Razvoj spletnih in mobilnih aplikacij po meri.</p>
+            </div>
+            <a class="gumb" href="narocilo.html">Naroči</a>
+        </section>
+        <section class="storitev">
+            <div class="znak" aria-hidden="true"></div>
+            <div>
+                <h2>Tehnična podpora</h2>
+                <p>Pomoč, vzdrževanje in posodobitve obstoječih sistemov.</p>
+            </div>
+            <a class="gumb" href="narocilo.html">Naroči</a>
+        </section>
+
+        <section class="dodatno" id="o-nas">
+        <h2 class="sredina">O nas</h2>
+        <section class="okvir">
+            <h2>Kdo smo?</h2>
+            <p>TechSolutions je podjetje, ki se ukvarja z razvojem spletnih strani, aplikacij in informacijskih rešitev.</p>
+            <p>Naše delo je namenjeno predvsem manjšim podjetjem in posameznikom, ki želijo izboljšati svojo digitalno prisotnost.</p>
+            <h2>Naša vizija</h2>
+            <p>Želimo ustvarjati enostavne in uporabne rešitve, ki ljudem olajšajo vsakodnevno delo.</p>
+            <h2>Naš pristop</h2>
+            <p>Najprej prisluhnemo željam naročnika, nato pripravimo predlog rešitve in se dogovorimo o nadaljnjih korakih.</p>
+            <a class="gumb" href="index.html#storitve">Naše storitve</a>
+        </section>
+        </section>
+
+        <section class="dodatno" id="kontakt">
+        <h2 class="sredina">Kontakt</h2>
+        <p class="sredina">Imate vprašanje? Izpolnite kontaktni obrazec.</p>
+        <form class="obrazec" action="#kontakt-potrditev" method="get">
+            <label for="kontakt-ime">Ime in priimek</label>
+            <input id="kontakt-ime" type="text" required>
+            <label for="kontakt-email">E-pošta</label>
+            <input id="kontakt-email" type="email" required>
+            <label for="kontakt-zadeva">Zadeva</label>
+            <input id="kontakt-zadeva" type="text" required>
+            <label for="kontakt-sporocilo">Sporočilo</label>
+            <textarea id="kontakt-sporocilo" rows="5" required></textarea>
+            <button type="submit">Pošlji sporočilo</button>
+        </form>
+
+        </section>
+        <p class="potrditev" id="kontakt-potrditev">Prikaz potrditve sporočila (demo). Sporočilo ni bilo poslano.</p>    </main>
+    <footer>
+        <p>© 2025 TechSolutions – Vse pravice pridržane.</p>
+    </footer>
+</body>
+</html>
