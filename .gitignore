@@ -1,0 +1,19 @@
+# LaTeX
+*.aux
+*.log
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
+
+# Sistemske datoteke
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Nastavitve urejevalnikov
+.vscode/
+.idea/
