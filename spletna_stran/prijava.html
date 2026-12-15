@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prijava | TechSolutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="glava">
+            <a class="logo" href="index.html"><span class="logo-ikona"><img src="logo.png" alt=""></span><span>TechSolutions</span></a>
+            <nav aria-label="Glavna navigacija">
+                <a href="index.html">Domov</a>
+                <a href="index.html#storitve">Storitve</a>
+                <a href="index.html#o-nas">O nas</a>
+                <a href="index.html#kontakt">Kontakt</a>
+                <a class="gumb racun-gumb" href="prijava.html">Prijava</a>
+            </nav>
+        </div>
+    </header>
+    <main class="prijava-stran">
+        <h1>Prijava v sistem</h1>
+        <form class="obrazec" action="prijava.html#racun" method="get">
+            <label for="uporabnik">Uporabniško ime / E-pošta</label>
+            <input id="uporabnik" type="text" required>
+            <label for="prijavno-geslo">Geslo</label>
+            <input id="prijavno-geslo" type="password" required aria-describedby="demo-prijave">
+            <label class="potrditveno"><input type="checkbox"> Zapomni si me</label>
+            <button type="submit">Prijava</button>
+            <p class="sredina registracija">Nimate računa? <a href="prijava.html#registracija">Registrirajte se</a></p>
+            <p class="sredina pozabljeno"><a href="prijava.html#geslo">Pozabljeno geslo?</a></p>
+        </form>
+        <p class="sredina opomba" id="demo-prijave">Demo prijava – ne uporabljajte pravega gesla.</p>
+
+        <section class="dodatno" id="registracija">
+        <h2 class="sredina">Registracija</h2>
+        <p class="sredina">Demo obrazec – ne vnašajte pravih gesel.</p>
+        <form class="obrazec" action="prijava.html#racun" method="get">
+            <label for="registracija-ime">Ime in priimek</label>
+            <input id="registracija-ime" type="text" required>
+            <label for="registracija-email">E-pošta</label>
+            <input id="registracija-email" type="email" required>
+            <label for="registracija-geslo">Geslo</label>
+            <input id="registracija-geslo" type="password" required minlength="6">
+            <label for="registracija-ponovitev">Ponovite geslo</label>
+            <input id="registracija-ponovitev" type="password" required minlength="6">
+            <button type="submit">Registracija</button>
+        </form>
+        <p class="sredina">Že imate račun? <a href="prijava.html">Prijavite se</a></p>
+        </section>
+
+        <section class="dodatno" id="geslo">
+        <h2 class="sredina">Ponastavitev gesla</h2>
+        <p class="sredina">Vnesite e-poštni naslov za ponastavitev gesla.</p>
+        <form class="obrazec" action="#geslo-potrditev" method="get">
+            <label for="geslo-email">E-pošta</label>
+            <input id="geslo-email" type="email" required>
+            <button type="submit">Ponastavi geslo</button>
+        </form>
+        <p class="sredina"><a href="prijava.html">Nazaj na prijavo</a></p>
+        </section>
+        <p class="potrditev" id="geslo-potrditev">Prikaz potrditve. E-poštno sporočilo ni bilo poslano.</p>
+
+        <section class="dodatno" id="racun">
+        <h2 class="sredina">Moj račun</h2>
+        <p class="sredina">Predstavitev uporabniškega računa z vzorčnimi podatki.</p>
+        <section class="okvir">
+            <h2>Uporabniški račun</h2>
+            <p>Tu lahko dostopate do profila, naročil in obvestil.</p>
+            <ul class="seznam">
+                <li><a href="prijava.html#profil">Uredi profil</a></li>
+                <li><a href="prijava.html#moja-narocila">Moja naročila</a></li>
+                <li><a href="prijava.html#obvestila">Obvestila</a></li>
+                <li><a href="prijava.html#ocena">Oceni storitev</a></li>
+            </ul>
+            <a class="gumb" href="prijava.html">Odjava</a>
+        </section>
+        </section>
+
+        <section class="dodatno" id="profil">
+        <h2 class="sredina">Urejanje profila</h2>
+        <p class="sredina">Podatki se v tem prototipu ne shranjujejo.</p>
+        <form class="obrazec" action="#profil-potrditev" method="get">
+            <label for="profil-ime">Ime in priimek</label>
+            <input id="profil-ime" type="text" value="Primer uporabnika" required>
+            <label for="profil-email">E-pošta</label>
+            <input id="profil-email" type="email" value="uporabnik@example.com" required>
+            <label for="profil-telefon">Telefon</label>
+            <input id="profil-telefon" type="tel" >
+            <button type="submit">Shrani spremembe</button>
+        </form>
+        <p class="sredina"><a href="prijava.html#racun">Nazaj na moj račun</a></p>
+        </section>
+        <p class="potrditev" id="profil-potrditev">Prikaz potrditve spremembe profila (demo).</p>
+
+        <section class="dodatno" id="moja-narocila">
+        <h2 class="sredina">Moja naročila</h2>
+        <p class="sredina">Primer prikaza stanja naročil.</p>
+        <div class="tabela">
+            <table>
+                <thead><tr><th>Št. naročila</th><th>Storitev</th><th>Stanje</th></tr></thead>
+                <tbody>
+                    <tr><td>001</td><td>Razvoj spletnih strani</td><td>V obdelavi</td></tr>
+                    <tr><td>002</td><td>Tehnična podpora</td><td>Zaključeno – <a href="prijava.html#ocena">Oceni</a></td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="sredina"><a href="prijava.html#racun">Nazaj na moj račun</a></p>
+        </section>
+
+        <section class="dodatno" id="obvestila">
+        <h2 class="sredina">Obvestila</h2>
+        <p class="sredina">Primeri obvestil o naročilih.</p>
+        <section class="okvir">
+            <h2>Naročilo v obdelavi</h2>
+            <p>Naročilo št. 001 je prikazano kot naročilo v obdelavi.</p>
+        </section>
+        <section class="okvir">
+            <h2>Naročilo zaključeno</h2>
+            <p>Za naročilo št. 002 je na voljo <a href="prijava.html#ocena">ocena storitve</a>.</p>
+        </section>
+        <p class="sredina"><a href="prijava.html#racun">Nazaj na moj račun</a></p>
+        </section>
+
+        <section class="dodatno" id="ocena">
+        <h2 class="sredina">Oceni storitev</h2>
+        <p class="sredina">Izberite storitev in podajte svoje mnenje.</p>
+        <form class="obrazec" action="#ocena-potrditev" method="get">
+            <label for="ocena-storitev">Storitev</label>
+            <select id="ocena-storitev" required>
+                <option value="">Izberi storitev ...</option>
+                <option>Razvoj spletnih strani</option>
+                <option>Izdelava aplikacij</option>
+                <option>Tehnična podpora</option>
+            </select>
+            <label for="ocena-ocena">Ocena</label>
+            <select id="ocena-ocena" required>
+                <option value="">Izberi oceno ...</option>
+                <option>5 – Odlično</option>
+                <option>4 – Prav dobro</option>
+                <option>3 – Dobro</option>
+                <option>2 – Zadostno</option>
+                <option>1 – Slabo</option>
+            </select>
+            <label for="ocena-mnenje">Mnenje</label>
+            <textarea id="ocena-mnenje" rows="5" required></textarea>
+            <button type="submit">Oddaj oceno</button>
+        </form>
+        <p class="sredina"><a href="prijava.html#moja-narocila">Nazaj na naročila</a></p>
+        </section>
+        <p class="potrditev" id="ocena-potrditev">Prikaz potrditve ocene. Ocena ni bila shranjena.</p>
+    </main>
+    <footer>
+        <p>© 2025 TechSolutions – Vse pravice pridržane.</p>
+    </footer>
+</body>
+</html>
