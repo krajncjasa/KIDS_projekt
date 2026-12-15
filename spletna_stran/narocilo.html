@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naročilo storitve | TechSolutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="glava">
+            <a class="logo" href="index.html"><span class="logo-ikona"><img src="logo.png" alt=""></span><span>TechSolutions</span></a>
+            <nav aria-label="Glavna navigacija">
+                <a href="index.html">Domov</a>
+                <a href="index.html#storitve" class="aktivna" aria-current="page">Storitve</a>
+                <a href="index.html#o-nas">O nas</a>
+                <a href="index.html#kontakt">Kontakt</a>
+                <a class="gumb racun-gumb" href="prijava.html">Moj račun</a>
+            </nav>
+        </div>
+    </header>
+    <main class="narocilo-stran">
+        <h1>Naročilo storitve</h1>
+        <p class="sredina">Izpolnite obrazec in oddajte naročilo za izbrano storitev.</p>
+        <form class="obrazec" action="#potrditev" method="get">
+            <label for="ime">Ime in priimek:</label>
+            <input id="ime" type="text" required>
+            <label for="email">E-pošta:</label>
+            <input id="email" type="email" required>
+            <label for="storitev">Storitev:</label>
+            <select id="storitev" required>
+                <option value="">Izberi storitev ...</option>
+                <option>Razvoj spletnih strani</option>
+                <option>Izdelava aplikacij</option>
+                <option>Tehnična podpora</option>
+            </select>
+            <label for="opis">Opis zahtevka / projekta:</label>
+            <textarea id="opis" rows="3" required></textarea>
+            <button type="submit">Potrdi naročilo</button>
+        </form>
+        <p class="potrditev" id="potrditev">Prikaz potrditve naročila (demo). Naročilo ni bilo poslano.</p>
+    </main>
+    <footer>
+        <p>© 2025 TechSolutions – Vse pravice pridržane.</p>
+    </footer>
+</body>
+</html>
