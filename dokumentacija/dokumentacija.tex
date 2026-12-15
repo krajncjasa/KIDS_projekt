@@ -1,0 +1,71 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage[margin=25mm]{geometry}
+\usepackage{graphicx,float}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{25mm}
+\includegraphics[width=40mm]{slike/logo.png}\\[15mm]
+{\Huge\bfseries TechSolutions}\\[5mm]
+{\Large Dokumentacija spletne strani}\\[20mm]
+{\large Jaša Krajnc\\ Jan Meh\\ Andraž Dimec}
+\vfill December 2026
+\end{titlepage}
+\section{Opis spletne strani}
+TechSolutions je spletna stran podjetja, ki ponuja izdelavo spletnih strani, razvoj aplikacij in tehnično podporo. Obiskovalec lahko pregleda storitve, spozna podjetje in preizkusi obrazec za naročilo. Stran ima tri HTML podstrani.
+\section{Tehnični del}
+\subsection{Struktura projekta}
+\begin{itemize}
+\item \texttt{index.html} -- začetna stran, storitve, o podjetju in kontakt.
+\item \texttt{prijava.html} -- prijava, registracija in uporabniški račun.
+\item \texttt{narocilo.html} -- obrazec za naročilo storitve.
+\item \texttt{style.css} -- oblikovanje vseh strani.
+\item \texttt{logo.png} -- logotip podjetja.
+\item \texttt{FUNKCIONALNOSTI.md} -- seznam funkcionalnosti.
+\item \texttt{wireframe.png} -- žični modeli.
+\item \texttt{main.tex} in \texttt{Vaja\_6.pdf} -- prejšnja analiza rešitev.
+\item \texttt{.gitignore} -- izključitev nepotrebnih datotek.
+\item \texttt{dokumentacija/} -- dokumentacija in mapa s slikami.
+\end{itemize}
+\subsection{Uporabljene tehnologije}
+HTML uporabljamo za vsebino in obrazce, CSS pa za izgled strani. Git in GitHub uporabljamo za skupinsko delo in shranjevanje sprememb. Dokumentacija je napisana v LaTeXu. Stran je statični prototip brez podatkovne baze.
+\subsection{Lokalni zagon}
+Ko so spletne datoteke dodane v repozitorij, v terminal vpišemo:
+\begin{verbatim}
+git clone https://github.com/krajncjasa/KIDS_projekt.git
+cd KIDS_projekt
+\end{verbatim}
+Nato odpremo datoteko \texttt{index.html} v brskalniku. HTML datoteke, CSS in logotip morajo biti v isti mapi.
+\newpage
+\section{Navodila za uporabo}
+\subsection{Začetna stran}
+Na začetni strani (slika~\ref{fig:index}) pregledamo storitve podjetja. Gumb Naroči nas preusmeri na obrazec za naročilo. Povezavi O nas in Kontakt vodita do razdelkov na isti strani, Moj račun pa do prijave. Iskalnik je le prikaz prototipa.
+\begin{figure}[H]
+\centering
+\IfFileExists{slike/index.png}{\includegraphics[width=\linewidth,height=65mm,keepaspectratio]{slike/index.png}}{\fbox{\parbox[c][35mm][c]{.9\linewidth}{\centering Manjka posnetek: index.png}}}
+\caption{Začetna stran}\label{fig:index}
+\end{figure}
+\subsection{Prijava}
+Na strani za prijavo (slika~\ref{fig:prijava}) lahko vnesemo testne podatke, odpremo registracijo ali ponastavitev gesla. Prikaz računa vsebuje profil, naročila, obvestila in ocenjevanje. Odjava vodi nazaj na prijavo. Prava prijava in shranjevanje podatkov nista izvedena.
+\begin{figure}[H]
+\centering
+\IfFileExists{slike/prijava.png}{\includegraphics[width=\linewidth,height=65mm,keepaspectratio]{slike/prijava.png}}{\fbox{\parbox[c][35mm][c]{.9\linewidth}{\centering Manjka posnetek: prijava.png}}}
+\caption{Stran za prijavo}\label{fig:prijava}
+\end{figure}
+\newpage
+\subsection{Naročilo storitve}
+Na strani za naročilo (slika~\ref{fig:narocilo}) vnesemo ime in e-pošto, izberemo storitev ter opišemo projekt. Gumb Potrdi naročilo prikaže demonstracijsko potrditev. Naročilo se dejansko ne pošlje. Z navigacijo se vrnemo na storitve ali odpremo račun.
+\begin{figure}[H]
+\centering
+\IfFileExists{slike/narocilo.png}{\includegraphics[width=\linewidth,height=100mm,keepaspectratio]{slike/narocilo.png}}{\fbox{\parbox[c][55mm][c]{.9\linewidth}{\centering Manjka posnetek: narocilo.png}}}
+\caption{Obrazec za naročilo}\label{fig:narocilo}
+\end{figure}
+\section{Zaključek}
+Spletna stran omogoča pregled ponudbe in prikaz osnovnih uporabniških postopkov. Za dejansko uporabo bi bilo treba dodati obdelavo obrazcev, prijavo in shranjevanje podatkov.
+\end{document}
